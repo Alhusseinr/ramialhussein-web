@@ -1,33 +1,26 @@
 export const timelineData = [
   {
+    title: "Senior Associate Software Engineer",
+    company: "JP Morgan Chase",
+    location: "Jersey City, NJ",
+    date: "January 2025 – present",
+    description: "Leading critical authentication initiatives at JP Morgan Chase, I spearheaded the OTP authentication project that enables 200K-300K business users to authenticate through Chase.com, significantly reducing user turnover. I architected and decomposed a monolithic authentication system into 5 scalable microservices using Java 21, Spring Boot, Apache Kafka, and CQL with multi-threading optimization. My work includes pioneering omnichannel integration that connects digital and non-digital channels through a unified OTP orchestrator, enhancing security and reducing fraud. I also led phone ownership verification and retail space integration projects, initiated QR code authentication innovation using Knock Knock technology, and implemented contract testing with PactFlow to ensure seamless microservice integration while mentoring team members through regular knowledge sharing sessions.",
+  },
+  {
     title: "Associate Software Engineer",
-    company: "JPMorgan Chase & Co",
-    location: "Jersey City",
-    date: "Oct 2021 - Present",
-    description: `I spearheaded a major migration from IBM MQ to Apache Kafka to handle over a million daily events, modernized voice authentication systems under tight deadlines, and maintained 24/7 production support. I also upgraded call center APIs to Spring Boot for a 25% performance boost, introduced OTP-based authentication for chase.com, and transformed monolithic applications into microservices—cutting production incidents by 50%. Throughout these initiatives, I enhanced security measures (reducing fraud by 65%), drove test automation with TDD/BDD, and ensured a seamless omnichannel customer experience by integrating both digital and non-digital channels.`,
-  },
-  {
-    title: "Junior Software Developer",
-    company: "Rapid Filing Services LLC",
-    location: "New York",
-    date: "March 2018 - Feb 2020",
-    description: `I designed and implemented an internal software tool that boosted efficiency by 30% and improved team communication. I also performed comprehensive debugging and analysis across six web applications, ensuring smooth functionality. Additionally, I deployed annual tax changes to support new-year filers and enhanced data security by implementing a hashing process for clear-text data, reducing vulnerabilities by 50%.`,
-  },
-  {
-    title: "Software Engineer Internship",
-    company: "Rapid Filing Services LLC",
-    location: "New York",
-    date: "Oct 2020 - Feb 2021",
-    description: `I collaborated on improving new software applications by thoroughly debugging, analyzing, and testing them, which reduced bugs by 30% before launch. I also contributed over 8,000 lines of code to an evolving codebase, resulting in a 50% boost in code efficiency.`,
+    company: "JP Morgan Chase",
+    location: "Jersey City, NJ",
+    date: "October 2021 – December 2024",
+    description: "During my tenure as Associate Software Engineer, I spearheaded major infrastructure modernization initiatives, including migrating from IBM MQ to Apache Kafka to process 2-3 million daily events using distributed systems architecture, significantly improving microservice performance and data processing efficiency. I modernized legacy voice authentication platforms by migrating from database insertions to RESTful API-based vendor solutions, enabling seamless datacenter migration under tight deadlines using Agile methodology. As primary contact for 20+ on-call rotations, I achieved 5-8 minute mitigation times for critical authentication issues while implementing strict runbooks to prevent user turnover. Additionally, I developed comprehensive performance testing strategies using JMeter and BlazeMeter, and upgraded core call center authentication APIs from Spring to Spring Boot, achieving 25% performance improvement while resolving memory leaks and enhancing production logging through cloud-native optimization.",
   },
 ];
 
 export const educationData = [
   {
-    title: "Bachelor of Science in Computer Science",
+    title: "Bachelors Degree of Science in Computer Science",
     company: "Montclair State University",
-    location: "Montclair",
-    date: "May 2021",
-    description: `Graduated with learning object-oriented design, data structures, and software engineering methodologies.`,
+    location: "Montclair, NJ",
+    date: "August 2016 – May 2021",
+    description: "AWS Certified Cloud Practitioner (2023-2026)",
   },
 ]

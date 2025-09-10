@@ -36,7 +36,12 @@ const TimeComponent = () => {
   }, [time]);
 
   return (
-    <Box mt={8} textAlign="center">
+    <Box 
+      mt={4} 
+      textAlign="center"
+      opacity={0}
+      animation="fadeSlideUp 0.8s ease-out 1s forwards"
+    >
       <Text fontSize="md" mt={2}>
         its{" "}
         {time.toLocaleTimeString("en-US", {
