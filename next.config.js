@@ -6,8 +6,8 @@ const nextConfig = {
   images: {
     unoptimized: true
   },
-  basePath: process.env.NODE_ENV === 'production' ? '/ramialhussein-web' : '',
-  assetPrefix: process.env.NODE_ENV === 'production' ? '/ramialhussein-web' : '',
+  basePath: process.env.VERCEL ? '' : (process.env.NODE_ENV === 'production' ? '/ramialhussein-web' : ''),
+  assetPrefix: process.env.VERCEL ? '' : (process.env.NODE_ENV === 'production' ? '/ramialhussein-web' : ''),
 }
 
 module.exports = nextConfig;
