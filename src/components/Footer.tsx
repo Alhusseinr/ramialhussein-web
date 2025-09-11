@@ -6,9 +6,7 @@ const Footer = () => {
   return (
     <Box 
       as="footer" 
-      bg="gray.900" 
-      borderTop="1px solid" 
-      borderColor="gray.700"
+      bg="transparent" 
       mt={16}
     >
       <Box maxW="900px" mx="auto" px={6} py={12}>
@@ -87,23 +85,21 @@ const Footer = () => {
           </Link>
         </Flex>
 
-        <Box height="1px" bg="gray.700" mb={8}></Box>
-
         <Flex 
           direction={{ base: "column", sm: "row" }} 
           justify="space-between" 
           align="center" 
           gap={4}
         >
-          <Text fontSize="sm" color="gray.500">
+          <Text fontSize="sm" color="gray.300" fontWeight="medium">
             © 2025 Rami Alhussein. All rights reserved.
           </Text>
           <Flex align="center" gap={1}>
-            <Text fontSize="sm" color="gray.500">
+            <Text fontSize="sm" color="gray.300" fontWeight="medium">
               Built with
             </Text>
             <FaHeart color="#e53e3e" size="12" />
-            <Text fontSize="sm" color="gray.500">
+            <Text fontSize="sm" color="gray.300" fontWeight="medium">
               using Next.js & Chakra UI
             </Text>
           </Flex>

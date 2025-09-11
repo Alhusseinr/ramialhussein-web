@@ -19,7 +19,8 @@ const Experience = () => {
         {timelineData.map((item, index) => (
           <Box key={index} mb={8}>
             <Box 
-              bg="gray.800" 
+              bg="rgba(31, 41, 55, 0.8)"
+              backdropFilter="blur(10px)" 
               p={6} 
               borderRadius="xl" 
               width="100%"
@@ -91,7 +92,8 @@ const Experience = () => {
         {educationData.map((item, index) => (
           <Box key={index} mb={6}>
             <Box 
-              bg="gray.800" 
+              bg="rgba(31, 41, 55, 0.8)"
+              backdropFilter="blur(10px)" 
               p={6} 
               borderRadius="xl" 
               width="100%"

@@ -25,7 +25,8 @@ const About = () => {
                 Who am I?
             </Heading>
             <Box
-                bg="gray.800"
+                bg="rgba(31, 41, 55, 0.8)"
+                backdropFilter="blur(10px)"
                 p={8}
                 borderRadius="xl"
                 border="1px solid"

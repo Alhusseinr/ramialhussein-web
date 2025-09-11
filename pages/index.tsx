@@ -9,7 +9,7 @@ import Footer from '../src/components/Footer';
 
 const HomePage = () => {
   return (
-    <Box>
+    <Box bg="transparent" minH="100vh">
       <Header />
       <About />
       <Experience />

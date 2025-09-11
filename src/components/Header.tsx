@@ -10,7 +10,7 @@ const Header = () => {
       as="header" 
       color="white" 
       pt={16}
-      bgGradient="linear(to-br, gray.900, gray.800, gray.900)"
+      bg="transparent"
       position="relative"
       overflow="hidden"
     >
