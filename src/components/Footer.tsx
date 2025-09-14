@@ -4,12 +4,12 @@ import { FaLinkedin, FaEnvelope, FaGithub, FaFileAlt, FaHeart } from "react-icon
 
 const Footer = () => {
   return (
-    <Box 
-      as="footer" 
-      bg="transparent" 
-      mt={16}
+    <Box
+      as="footer"
+      bg="transparent"
+      mt={8}
     >
-      <Box maxW="900px" mx="auto" px={6} py={12}>
+      <Box maxW="900px" mx="auto" px={6} py={8}>
         <Box textAlign="center" mb={8}>
           <Text fontSize="xl" fontWeight="bold" color="white" mb={4}>
             Let's Connect
