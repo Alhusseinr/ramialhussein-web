@@ -28,7 +28,8 @@
   },
   "include": [
     "src",
-    "webpack.config.ts"
+    "pages",
+    "next-env.d.ts"
   ],
   "exclude": [
     "node_modules"

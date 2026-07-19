@@ -1,7 +1,5 @@
-node_modules
-/build
+node_modules/
+build/
 .next/
-./.next/
-
-.next
+out/
 .DS_Store

@@ -5,6 +5,7 @@ import { allProjects } from '../src/data/ProjectsData';
 import { ProjectCard } from '../src/components/Projects';
 import { useRouter } from 'next/router';
 import { terminal, MONO_FONT } from '../src/theme/terminal';
+import { Seo } from '../src/components/Seo';
 
 const CATEGORIES = ['All', 'Frontend', 'Backend', 'Full-stack'];
 
@@ -19,6 +20,11 @@ const ProjectsPage = () => {
 
   return (
     <Box minH="100vh">
+      <Seo
+        title="Projects"
+        path="/projects/"
+        description="Selected engineering work by Rami Alhussein — authentication credentials, AI platform capabilities, and event-driven systems at JPMorgan Chase scale."
+      />
       <Box maxW="1000px" mx="auto" px={{ base: 4, md: 8 }} py={10}>
         <Box
           as="button"

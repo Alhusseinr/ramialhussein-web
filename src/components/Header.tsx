@@ -13,7 +13,7 @@ const HERO_LINKS = [
   { label: "github", href: "https://github.com/Alhusseinr", accent: false },
   { label: "linkedin", href: "https://www.linkedin.com/in/rami-alhussein/", accent: false },
   { label: "email", href: "mailto:ramialhussein98@gmail.com", accent: false },
-  { label: "resume ↓", href: "./files/Resume.pdf", accent: true },
+  { label: "resume ↓", href: "/files/Resume.pdf", accent: true },
 ];
 
 const Header = () => {
