@@ -19,7 +19,7 @@ const Footer = () => {
         borderColor={terminal.divider}
       >
         <Box textAlign="center" mb={8}>
-          <Text fontSize="xl" fontWeight="bold" color={terminal.textPrimary} mb={4}>
+          <Text as="h2" fontSize="xl" fontWeight="bold" color={terminal.textPrimary} mb={4}>
             Let's Connect
           </Text>
           <Text fontSize="md" color={terminal.textSecondary} maxW="500px" mx="auto">

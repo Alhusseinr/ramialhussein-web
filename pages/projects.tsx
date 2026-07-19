@@ -45,6 +45,7 @@ const ProjectsPage = () => {
         </Box>
 
         <Text
+          as="h1"
           fontFamily={MONO_FONT}
           fontSize="sm"
           color={terminal.accent}

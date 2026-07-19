@@ -57,7 +57,7 @@ export const ProjectCard = ({ project, showFeaturedBadge = false }: ProjectCardP
       </Text>
     )}
     <Flex justify="space-between" align="flex-start" gap={3} mb={2}>
-      <Text fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
+      <Text as="h3" fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
         {project.title}
       </Text>
       {project.metric && (
@@ -128,6 +128,7 @@ const Projects = () => {
       animation="fadeSlideUp 0.6s ease-out 0.4s forwards"
     >
       <Text
+        as="h2"
         fontFamily={MONO_FONT}
         fontSize="sm"
         color={terminal.accent}

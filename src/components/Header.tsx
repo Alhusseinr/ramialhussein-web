@@ -39,6 +39,7 @@ const Header = () => {
             jersey city, nj · 6+ yrs
           </Text>
           <Text
+            as="h1"
             fontSize={{ base: "3xl", md: "4xl" }}
             fontWeight="bold"
             color={terminal.textPrimary}
