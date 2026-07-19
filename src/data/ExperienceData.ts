@@ -4,14 +4,21 @@ export const timelineData = [
     company: "JP Morgan Chase",
     location: "Jersey City, NJ",
     date: "January 2025 – present",
-    description: "Leading critical authentication initiatives at JP Morgan Chase, I spearheaded the OTP authentication project that enables 200K-300K business users to authenticate through Chase.com, significantly reducing user turnover. I architected and decomposed a monolithic authentication system into 5 scalable microservices using Java 21, Spring Boot, Apache Kafka, and CQL with multi-threading optimization. My work includes pioneering omnichannel integration that connects digital and non-digital channels through a unified OTP orchestrator, enhancing security and reducing fraud. I also led phone ownership verification and retail space integration projects, initiated QR code authentication innovation using Knock Knock technology, and implemented contract testing with PactFlow to ensure seamless microservice integration while mentoring team members through regular knowledge sharing sessions.",
+    description: "Leading end-to-end delivery of a new two-way SMS credential for the Apple Card–Chase integration, scaled to handle 250K transactions per day — I led discovery, design, and development across 4 teams, delivering design-to-QA in under a month, and am now driving testing and production rollout. I delivered a tap-a-card FIDO credential, rolling out FIDO authentication capabilities to 3.5M+ customers, and shipped the platform's first AI capability: classifying customer yes/no intent from inbound text messages within the authentication gateway using AWS Bedrock. I also built an internal LLM-powered log-analysis tool that cut debugging time by 75%+ — turning days of triage into hours — with a UI layer that lets product partners trace flows and report issues without engineering support. Additionally, I migrated OTP authentication from an external vendor to internal digital tools across Teller, Branch, and Call Center channels, saving millions in vendor costs and unifying the omnichannel experience, and led triage, remediation, and deployment of fixes for major production code breaks surfaced by AI-driven analysis.",
   },
   {
     title: "Associate Software Engineer",
     company: "JP Morgan Chase",
     location: "Jersey City, NJ",
     date: "October 2021 – December 2024",
-    description: "During my tenure as Associate Software Engineer, I spearheaded major infrastructure modernization initiatives, including migrating from IBM MQ to Apache Kafka to process 2-3 million daily events using distributed systems architecture, significantly improving microservice performance and data processing efficiency. I modernized legacy voice authentication platforms by migrating from database insertions to RESTful API-based vendor solutions, enabling seamless datacenter migration under tight deadlines using Agile methodology. As primary contact for 20+ on-call rotations, I achieved 5-8 minute mitigation times for critical authentication issues while implementing strict runbooks to prevent user turnover. Additionally, I developed comprehensive performance testing strategies using JMeter and BlazeMeter, and upgraded core call center authentication APIs from Spring to Spring Boot, achieving 25% performance improvement while resolving memory leaks and enhancing production logging through cloud-native optimization.",
+    description: "During my tenure as Associate Software Engineer, I spearheaded the migration from IBM MQ to Apache Kafka across a distributed data pipeline, managing 1M+ daily events and significantly improving processing efficiency. I deconstructed a monolithic application into microservices, reducing production incidents by 50% and increasing scalability, and upgraded the core call-center authentication REST API from Spring to Spring Boot, integrating internal libraries and achieving a 25% performance improvement. I also strengthened customer authentication workflows with advanced security measures, reducing fraud incidents by 65%.",
+  },
+  {
+    title: "Junior Software Developer",
+    company: "Rapid Filing Services LLC",
+    location: "New York, NY",
+    date: "March 2018 – February 2020",
+    description: "I designed and implemented an internal software tool that improved team efficiency by 30%, and enhanced database security by scripting hashing of all clear-text stored data, reducing vulnerabilities by 50%. I also deployed annual tax-bracket and compliance updates across six web apps, ensuring seamless support for new-year filers.",
   },
 ];
 
