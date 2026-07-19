@@ -1,6 +1,7 @@
 import React from "react";
 import { Box, Flex, Text, Link } from "@chakra-ui/react";
-import { FaLinkedin, FaEnvelope, FaGithub, FaFileAlt, FaHeart } from "react-icons/fa";
+import { FaLinkedin, FaEnvelope, FaGithub, FaFileAlt } from "react-icons/fa";
+import { terminal, MONO_FONT } from "../theme/terminal";
 
 const Footer = () => {
   return (
@@ -9,12 +10,19 @@ const Footer = () => {
       bg="transparent"
       mt={8}
     >
-      <Box maxW="900px" mx="auto" px={6} py={8}>
+      <Box
+        maxW="900px"
+        mx="auto"
+        px={6}
+        py={8}
+        borderTop="1px solid"
+        borderColor={terminal.divider}
+      >
         <Box textAlign="center" mb={8}>
-          <Text fontSize="xl" fontWeight="bold" color="white" mb={4}>
+          <Text fontSize="xl" fontWeight="bold" color={terminal.textPrimary} mb={4}>
             Let's Connect
           </Text>
-          <Text fontSize="md" color="gray.400" maxW="500px" mx="auto">
+          <Text fontSize="md" color={terminal.textSecondary} maxW="500px" mx="auto">
             I'm always interested in discussing new opportunities, projects, or just connecting with fellow developers.
           </Text>
         </Box>
@@ -24,7 +32,8 @@ const Footer = () => {
             href="https://www.linkedin.com/in/rami-alhussein/"
             target="_blank"
             rel="noopener noreferrer"
-            _hover={{ color: "blue.300", transform: "translateY(-2px)" }}
+            color={terminal.textSecondary}
+            _hover={{ color: terminal.accent, transform: "translateY(-2px)" }}
             transition="all 0.2s"
             display="flex"
             alignItems="center"
@@ -35,12 +44,13 @@ const Footer = () => {
               LinkedIn
             </Text>
           </Link>
-          
+
           <Link
             href="mailto:ramialhussein98@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
-            _hover={{ color: "blue.300", transform: "translateY(-2px)" }}
+            color={terminal.textSecondary}
+            _hover={{ color: terminal.accent, transform: "translateY(-2px)" }}
             transition="all 0.2s"
             display="flex"
             alignItems="center"
@@ -51,12 +61,13 @@ const Footer = () => {
               Email
             </Text>
           </Link>
-          
+
           <Link
             href="https://github.com/Alhusseinr"
             target="_blank"
             rel="noopener noreferrer"
-            _hover={{ color: "blue.300", transform: "translateY(-2px)" }}
+            color={terminal.textSecondary}
+            _hover={{ color: terminal.accent, transform: "translateY(-2px)" }}
             transition="all 0.2s"
             display="flex"
             alignItems="center"
@@ -67,12 +78,13 @@ const Footer = () => {
               GitHub
             </Text>
           </Link>
-          
+
           <Link
             href="./files/Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            _hover={{ color: "blue.300", transform: "translateY(-2px)" }}
+            color={terminal.textSecondary}
+            _hover={{ color: terminal.accent, transform: "translateY(-2px)" }}
             transition="all 0.2s"
             display="flex"
             alignItems="center"
@@ -85,24 +97,18 @@ const Footer = () => {
           </Link>
         </Flex>
 
-        <Flex 
-          direction={{ base: "column", sm: "row" }} 
-          justify="space-between" 
-          align="center" 
+        <Flex
+          direction={{ base: "column", sm: "row" }}
+          justify="space-between"
+          align="center"
           gap={4}
         >
-          <Text fontSize="sm" color="gray.300" fontWeight="medium">
-            © 2025 Rami Alhussein. All rights reserved.
+          <Text fontFamily={MONO_FONT} fontSize="xs" color={terminal.textTertiary}>
+            © 2026 Rami Alhussein. All rights reserved.
           </Text>
-          <Flex align="center" gap={1}>
-            <Text fontSize="sm" color="gray.300" fontWeight="medium">
-              Built with
-            </Text>
-            <FaHeart color="#e53e3e" size="12" />
-            <Text fontSize="sm" color="gray.300" fontWeight="medium">
-              using Next.js & Chakra UI
-            </Text>
-          </Flex>
+          <Text fontFamily={MONO_FONT} fontSize="xs" color={terminal.textTertiary}>
+            Built with Next.js & Chakra UI
+          </Text>
         </Flex>
       </Box>
     </Box>

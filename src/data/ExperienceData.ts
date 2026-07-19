@@ -1,21 +1,58 @@
-export const timelineData = [
+export interface TimelineEntry {
+  title: string;
+  company: string;
+  location: string;
+  date: string;
+  bullets: string[];
+}
+
+export interface EducationEntry {
+  title: string;
+  company: string;
+  location: string;
+  date: string;
+  description: string;
+}
+
+export const timelineData: TimelineEntry[] = [
   {
     title: "Senior Associate Software Engineer",
     company: "JP Morgan Chase",
     location: "Jersey City, NJ",
     date: "January 2025 – present",
-    description: "Leading critical authentication initiatives at JP Morgan Chase, I spearheaded the OTP authentication project that enables 200K-300K business users to authenticate through Chase.com, significantly reducing user turnover. I architected and decomposed a monolithic authentication system into 5 scalable microservices using Java 21, Spring Boot, Apache Kafka, and CQL with multi-threading optimization. My work includes pioneering omnichannel integration that connects digital and non-digital channels through a unified OTP orchestrator, enhancing security and reducing fraud. I also led phone ownership verification and retail space integration projects, initiated QR code authentication innovation using Knock Knock technology, and implemented contract testing with PactFlow to ensure seamless microservice integration while mentoring team members through regular knowledge sharing sessions.",
+    bullets: [
+      "Leading end-to-end delivery of the Apple Card × Chase two-way SMS credential — 250K transactions/day, across 4 teams",
+      "Rolled out tap-a-card FIDO authentication to 3.5M+ customers",
+      "Shipped the platform's first AI capability: AWS Bedrock intent classification inside the auth gateway",
+      "Built an LLM-powered log-analysis tool that cut debugging time by 75%+",
+    ],
   },
   {
     title: "Associate Software Engineer",
     company: "JP Morgan Chase",
     location: "Jersey City, NJ",
     date: "October 2021 – December 2024",
-    description: "During my tenure as Associate Software Engineer, I spearheaded major infrastructure modernization initiatives, including migrating from IBM MQ to Apache Kafka to process 2-3 million daily events using distributed systems architecture, significantly improving microservice performance and data processing efficiency. I modernized legacy voice authentication platforms by migrating from database insertions to RESTful API-based vendor solutions, enabling seamless datacenter migration under tight deadlines using Agile methodology. As primary contact for 20+ on-call rotations, I achieved 5-8 minute mitigation times for critical authentication issues while implementing strict runbooks to prevent user turnover. Additionally, I developed comprehensive performance testing strategies using JMeter and BlazeMeter, and upgraded core call center authentication APIs from Spring to Spring Boot, achieving 25% performance improvement while resolving memory leaks and enhancing production logging through cloud-native optimization.",
+    bullets: [
+      "Migrated IBM MQ to Apache Kafka across a pipeline managing 1M+ daily events",
+      "Deconstructed a monolithic application into microservices — 50% fewer production incidents",
+      "Upgraded the call-center authentication API from Spring to Spring Boot, +25% performance",
+      "Strengthened authentication workflows, reducing fraud incidents by 65%",
+    ],
+  },
+  {
+    title: "Junior Software Developer",
+    company: "Rapid Filing Services LLC",
+    location: "New York, NY",
+    date: "March 2018 – February 2020",
+    bullets: [
+      "Designed an internal software tool that improved team efficiency by 30%",
+      "Scripted hashing of all clear-text stored data, reducing vulnerabilities by 50%",
+      "Deployed annual tax-bracket and compliance updates across six web apps",
+    ],
   },
 ];
 
-export const educationData = [
+export const educationData: EducationEntry[] = [
   {
     title: "Bachelors Degree of Science in Computer Science",
     company: "Montclair State University",
@@ -23,4 +60,4 @@ export const educationData = [
     date: "August 2016 – May 2021",
     description: "AWS Certified Cloud Practitioner (2023-2026)",
   },
-]
+];
