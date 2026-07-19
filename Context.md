@@ -36,7 +36,7 @@ Gotchas: `ProjectCard`/`TechChip` are exported from `src/components/Projects.tsx
 
 No test harness (deliberate — styling-focused static site): `npx tsc --noEmit` (covers `src/` + `pages/`) → `npm run build` → visual check (Playwright screenshots at 1280px and 390px widths).
 
-- **PR #4** — custom domain in SEO (`SITE_URL` → www.ramialhussein.com), robots.txt + sitemap.xml, semantic heading hierarchy (one h1/page), postcss advisory fixed via npm `overrides` (audit now 0), pruned unused framer-motion/_headers.txt/stale `main` field, GitHub Actions CI (tsc + build on PRs/master)
+- **PR #4 (merged)** — custom domain in SEO (`SITE_URL` → www.ramialhussein.com), robots.txt + sitemap.xml, semantic heading hierarchy (one h1/page), Lighthouse a11y fixes (`lang="en"` via `_document.tsx`, `<main>` landmarks, footer link aria-labels), postcss advisory fixed via npm `overrides` (audit now 0), pruned unused framer-motion/_headers.txt/stale `main` field, GitHub Actions CI (tsc + build on PRs/master). Post-merge Lighthouse: **a11y 100, SEO 100, best-practices 100, performance ~79** (perf ceiling is Chakra runtime CSS-in-JS — accepted)
 
 ## Known follow-ups / open items
 
