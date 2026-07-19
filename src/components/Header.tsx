@@ -3,10 +3,10 @@ import { Box, Flex, Text, Link } from "@chakra-ui/react";
 import TimeComponent from "./Time";
 import { terminal, MONO_FONT } from "../theme/terminal";
 
-const CURRENT_FOCUS = [
-  { label: "Apple Card × Chase SMS credential", metric: "250K txn/day" },
-  { label: "FIDO tap-a-card", metric: "3.5M+ customers" },
-  { label: "AWS Bedrock intent classification", metric: "" },
+const WHOAMI_LINES = [
+  "senior software engineer @ jpmorgan chase",
+  "authentication platforms · 6+ years",
+  "java · kafka · aws · ai tooling",
 ];
 
 const HERO_LINKS = [
@@ -103,16 +103,11 @@ const Header = () => {
             </Box>
           </Flex>
           <Box p={4} fontFamily={MONO_FONT} fontSize="sm" lineHeight="1.9">
-            <Text color={terminal.accent}>$ whoami --now</Text>
-            {CURRENT_FOCUS.map((item) => (
-              <Text key={item.label} color={terminal.textPrimary}>
+            <Text color={terminal.accent}>$ whoami</Text>
+            {WHOAMI_LINES.map((line) => (
+              <Text key={line} color={terminal.textPrimary}>
                 {"→ "}
-                {item.label}
-                {item.metric && (
-                  <Text as="span" color={terminal.textSecondary}>
-                    {"  "}{item.metric}
-                  </Text>
-                )}
+                {line}
               </Text>
             ))}
             <Text color={terminal.accent}>

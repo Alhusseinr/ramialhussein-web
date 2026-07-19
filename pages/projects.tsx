@@ -78,25 +78,7 @@ const ProjectsPage = () => {
 
         <SimpleGrid columns={{ base: 1, md: 2 }} gap={6}>
           {filteredProjects.map((project) => (
-            <Box key={project.id}>
-              {project.featured && (
-                <Text
-                  fontFamily={MONO_FONT}
-                  fontSize="xs"
-                  color={terminal.accent}
-                  border="1px solid"
-                  borderColor={terminal.accent}
-                  borderRadius="4px"
-                  px={2}
-                  py={0.5}
-                  display="inline-block"
-                  mb={2}
-                >
-                  featured
-                </Text>
-              )}
-              <ProjectCard project={project} />
-            </Box>
+            <ProjectCard key={project.id} project={project} showFeaturedBadge />
           ))}
         </SimpleGrid>
 
