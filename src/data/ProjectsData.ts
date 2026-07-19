@@ -2,6 +2,7 @@ export interface Project {
   id: string;
   title: string;
   description: string;
+  metric?: string;
   techStack: string[];
   liveUrl?: string;
   githubUrl?: string;
@@ -16,6 +17,7 @@ export const projectsData: Project[] = [
     id: 'apple-card-sms-credential',
     title: 'Two-Way SMS Credential — Apple Card × Chase',
     description: 'Leading end-to-end delivery of a new two-way SMS credential for the Apple Card–Chase integration, scaled to handle 250K transactions per day across 4 partner teams.',
+    metric: '250K txn/day',
     techStack: ['Java', 'Spring Boot', 'Apache Kafka', 'AWS', 'Microservices'],
     highlights: [
       'Led discovery, design, and development across 4 teams',
@@ -30,6 +32,7 @@ export const projectsData: Project[] = [
     id: 'fido-tap-a-card',
     title: 'Tap-a-Card FIDO Authentication',
     description: 'Delivered a tap-a-card FIDO credential, rolling out passwordless FIDO authentication capabilities to 3.5M+ Chase customers.',
+    metric: '3.5M+ customers',
     techStack: ['Java', 'Spring Boot', 'FIDO', 'NFC', 'RESTful APIs'],
     highlights: [
       'Rolled out FIDO authentication to 3.5M+ customers',
@@ -44,6 +47,7 @@ export const projectsData: Project[] = [
     id: 'ai-intent-classification',
     title: 'AI Intent Classification in Authentication Gateway',
     description: 'Delivered the authentication platform\'s first AI capability — classifying customer yes/no intent from inbound text messages within the authentication gateway using AWS Bedrock.',
+    metric: 'first AI on platform',
     techStack: ['AWS Bedrock', 'Java', 'Spring Boot', 'LLM', 'Intent Classification'],
     highlights: [
       'First AI capability shipped on the platform',
@@ -58,6 +62,7 @@ export const projectsData: Project[] = [
     id: 'llm-log-analysis',
     title: 'LLM-Powered Log Analysis Tool',
     description: 'Built an internal LLM-powered log-analysis tool that cut debugging time by 75%+, with a UI layer that lets product partners trace flows and report issues without engineering support.',
+    metric: '-75% triage time',
     techStack: ['LLM Tooling', 'React', 'TypeScript', 'Splunk', 'Dynatrace'],
     highlights: [
       'Cut debugging time by 75%+ — days of triage into hours',
@@ -72,6 +77,7 @@ export const projectsData: Project[] = [
     id: 'otp-vendor-migration',
     title: 'Omnichannel OTP Vendor Migration',
     description: 'Migrated OTP authentication from an external vendor to internal digital tools across Teller, Branch, and Call Center channels, saving millions in vendor costs.',
+    metric: '-65% fraud',
     techStack: ['Java', 'Spring Boot', 'RESTful APIs', 'Apache Kafka'],
     highlights: [
       'Saved millions in vendor costs',
@@ -86,6 +92,7 @@ export const projectsData: Project[] = [
     id: 'kafka-microservices-migration',
     title: 'Kafka Migration & Microservices Decomposition',
     description: 'Spearheaded migration from IBM MQ to Apache Kafka across a distributed data pipeline managing 1M+ daily events, and deconstructed a monolithic application into microservices.',
+    metric: '1M+ events/day',
     techStack: ['Apache Kafka', 'Java', 'Spring Boot', 'Cassandra', 'Microservices'],
     highlights: [
       'Migrated IBM MQ to Kafka across the pipeline',
@@ -100,6 +107,7 @@ export const projectsData: Project[] = [
     id: 'call-center-api',
     title: 'Call Center Authentication API',
     description: 'Upgraded the core call-center authentication REST API from Spring to Spring Boot, integrating internal libraries and achieving a 25% performance improvement.',
+    metric: '+25% performance',
     techStack: ['Spring Boot', 'Java', 'API Development', 'Performance Optimization'],
     highlights: [
       '25% performance improvement',
