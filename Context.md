@@ -31,17 +31,18 @@ Hero (`src/components/Header.tsx`): split layout — identity + mono pill links 
 3. **Next.js 15.5.2 → 15.5.20** — Vercel blocked the build on known CVEs; `npm audit fix` also applied (4 moderate findings remain, need breaking upgrades)
 4. **Follow-ups** (PR #2) — project card row alignment fix; hero terminal switched to generic `$ whoami` role summary
 
-## Deploy (two paths — canonical host unconfirmed)
+## Deploy
 
-- **Vercel:** builds automatically from GitHub; PR previews; blocks vulnerable Next.js versions
-- **GitHub Pages:** `npm run deploy` (`next build` → `gh-pages -d out`); this is why `out/` is tracked in git
+**Vercel is the canonical host** (decided 2026-07-19): `https://ramialhussein-web.vercel.app`, auto-deploys on merge to master, PR previews, blocks vulnerable Next.js versions. The GitHub Pages path (`gh-pages`, `basePath` hack, tracked `out/`) was removed; `out/` and `.next/` are git-ignored. The old GitHub Pages site may still serve stale content until Pages is disabled in repo settings — canonical meta tags point at Vercel.
 
-If consolidating, decide the canonical host first; dropping GitHub Pages would allow un-tracking `out/`.
+## SEO & analytics (added 2026-07-19)
+
+- `src/components/Seo.tsx` — per-page `<Head>`: title, description, canonical, Open Graph/Twitter (share image `public/og.png`, terminal-styled 1200×630), JSON-LD Person schema, SVG favicon. Used by `index`, `projects`, and `404`.
+- Analytics mounted in `_app.tsx`: Vercel Analytics + SpeedInsights + Google Analytics (`G-5SPX2SBL5D` via `next/script`). Hotjar was NOT restored (was in the deleted CRA-era `public/index.html`).
+- Terminal-style `pages/404.tsx`; `prefers-reduced-motion` respected in `globals.css`.
 
 ## Known follow-ups / open items
 
-- `public/files/Resume_old.pdf` is unreferenced — delete when convenient
-- `src/components/Contact.tsx` is dead code (unreferenced, old styling, has a `console.log`) — intentionally left out of redesign scope
-- `tsconfig.json` `include` covers `src/` only — `pages/` type errors only surface at `npm run build`
+- Disable GitHub Pages in repo settings (old site will serve stale content until then)
 - 4 moderate npm audit findings remain (breaking upgrades required)
-- No test harness — verification model is `npx tsc --noEmit` + `npm run build` + visual check
+- No test harness — verification model is `npx tsc --noEmit` + `npm run build` + visual check (tsconfig now type-checks `pages/` too)
