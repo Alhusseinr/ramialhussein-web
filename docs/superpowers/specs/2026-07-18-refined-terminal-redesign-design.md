@@ -38,7 +38,7 @@ Order: **Hero → Experience → Featured Projects → Footer.** The About secti
 Split layout, max-width ~1000px:
 
 - **Left column:** mono green kicker (`jersey city, nj · 6+ yrs`), name in large bold sans, subtitle "Senior Software Engineer — authentication platforms at JPMorgan Chase", then link row as bordered mono pill buttons: `github`, `linkedin`, `email`, and `resume ↓` (green border/text). Links keep current hrefs, including `./files/Resume.pdf`.
-- **Right column:** terminal window card — `#010409` body, `#161b22` title bar with red/yellow/green traffic lights and `rami@chase ~` plus the live clock (existing `Time` component moves into the title bar, restyled mono). Body shows:
+- **Right column:** terminal window card — `#010409` body, `#161b22` title bar with red/yellow/green traffic lights and `rami@chase ~` plus the live clock (existing `Time` component moves into the title bar, restyled mono, **clock only** — the rotating "I am probably coding…" personality message is removed). Body shows:
   - `$ whoami --now` (green)
   - `→ Apple Card × Chase SMS credential  250K txn/day`
   - `→ FIDO tap-a-card  3.5M+ customers`
@@ -46,18 +46,24 @@ Split layout, max-width ~1000px:
   - `$ ▊` blinking cursor
   - Content sourced from a small const in the component (or data file) so it's easy to update.
 - **Responsive:** columns stack vertically at `base`, side-by-side at `md+`.
+- **Content fix:** the header email link currently points to `alhusseinfba98@gmail.com`; change it to `ramialhussein98@gmail.com` to match the footer and the user's actual address.
 
 ### Experience (restyle `src/components/Experience.tsx`)
 
 - Keep timeline card structure and `timelineData`/`educationData` from `src/data/ExperienceData.ts`.
 - Restyle: new palette, dates in green mono, `## EXPERIENCE` mono section label.
-- **Content change:** convert each role's paragraph `description` to 3–4 tight bullets (new `bullets: string[]` field replacing or alongside `description`), content drawn from the current resume.
+- **Content change:** the `description: string` field is **replaced** by `bullets: string[]` (3–4 tight bullets per role, content drawn from the current resume). `Experience.tsx` renders bullets only; the existing `Array.isArray(item.description)` branch is removed along with the field.
+- **Education:** the education block rendered inside `Experience.tsx` follows the same pattern — `## EDUCATION` mono green label, neutral card, dates in green mono. `educationData` keeps `description: string` (it's a one-liner, not bullets).
 
 ### Projects (restyle `src/components/Projects.tsx` + `pages/projects.tsx`)
 
 - Keep card layout and `ProjectsData.ts` shape.
-- Restyle: `#30363d` border with 2px green left edge, headline metric shown in green mono (add optional `metric?: string` field to `Project`), tech badges as bordered mono chips in neutral gray, remove colored category badges, `## SELECTED WORK` label. "View All Projects" button restyled as bordered mono button.
-- `/projects` page gets the same card treatment.
+- Restyle: `#30363d` border with 2px green left edge, headline metric shown in green mono (add optional `metric?: string` field to `Project`), tech badges as bordered mono chips in neutral gray, remove colored category badges from cards, `## SELECTED WORK` label. "View All Projects" button restyled as bordered mono button.
+- **`/projects` page specifics** (`pages/projects.tsx`):
+  - Cards get the same treatment as above.
+  - The category filter row **stays** (it's functional) but is restyled: neutral bordered mono chips, active state = green border + green text. The `category` field remains in the data; it just isn't shown as a colored badge on cards.
+  - The yellow "Featured" badge becomes a small green mono outline chip (`featured`).
+  - The `gray.800` page header bar is replaced by the standard canvas: mono green `← back` link and a `## ALL PROJECTS` section label, matching the home page pattern.
 
 ### Footer (restyle `src/components/Footer.tsx`)
 
@@ -65,10 +71,13 @@ Match new palette; mono details; keep existing links.
 
 ## Removals
 
-- `src/components/MatrixBackground.tsx` — deleted (grid background is pure CSS).
+- `src/components/MatrixBackground.tsx` — deleted. It is mounted in `pages/_app.tsx`, so `_app.tsx` is edited to unmount it; the `<Theme appearance='dark'>` wrapper and `globals.css` import there stay.
 - `src/components/About.tsx` — deleted; removed from `pages/index.tsx`.
-- `src/components/Resume.tsx` — deleted (renders null today); removed from imports.
+- `src/components/Resume.tsx` — deleted (renders null today); removed from `pages/index.tsx` imports.
 - Rainbow accents (purple/blue/teal) and radial gradient overlays — removed everywhere.
+- `styles/globals.css` — updated: blueprint grid applied to the page background, a `blink` keyframe added for the terminal cursor, one simple fade-up keyframe kept, unused keyframes (`fadeSlideLeft`, `fadeSlideRight`, etc.) removed.
+
+Out of scope (pre-existing dead code, not touched): `src/app.tsx`, `src/index.tsx`, `src/components/Contact.tsx`.
 
 ## Non-Goals / Constraints
 
