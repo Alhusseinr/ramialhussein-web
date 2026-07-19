@@ -6,7 +6,7 @@ import { ProjectCard } from '../src/components/Projects';
 import { useRouter } from 'next/router';
 import { terminal, MONO_FONT } from '../src/theme/terminal';
 
-const CATEGORIES = ['All', 'Frontend', 'Backend', 'Full-stack', 'Mobile'];
+const CATEGORIES = ['All', 'Frontend', 'Backend', 'Full-stack'];
 
 const ProjectsPage = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
@@ -55,6 +55,7 @@ const ProjectsPage = () => {
               <Box
                 as="button"
                 key={category}
+                aria-pressed={active}
                 onClick={() => setSelectedCategory(category)}
                 fontFamily={MONO_FONT}
                 fontSize="xs"

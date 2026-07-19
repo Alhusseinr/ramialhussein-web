@@ -87,9 +87,9 @@ const Header = () => {
           overflow="hidden"
         >
           <Flex bg={terminal.surface} px={3} py={2} align="center" gap={2}>
-            <Box w="10px" h="10px" borderRadius="full" bg={terminal.trafficRed} />
-            <Box w="10px" h="10px" borderRadius="full" bg={terminal.trafficYellow} />
-            <Box w="10px" h="10px" borderRadius="full" bg={terminal.accent} />
+            <Box aria-hidden="true" w="10px" h="10px" borderRadius="full" bg={terminal.trafficRed} />
+            <Box aria-hidden="true" w="10px" h="10px" borderRadius="full" bg={terminal.trafficYellow} />
+            <Box aria-hidden="true" w="10px" h="10px" borderRadius="full" bg={terminal.accent} />
             <Text
               fontFamily={MONO_FONT}
               fontSize="xs"
@@ -119,6 +119,7 @@ const Header = () => {
               ${" "}
               <Box
                 as="span"
+                aria-hidden="true"
                 display="inline-block"
                 w="8px"
                 h="14px"
