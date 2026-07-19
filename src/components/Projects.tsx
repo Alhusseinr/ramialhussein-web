@@ -20,7 +20,12 @@ export const TechChip = ({ label }: { label: string }) => (
   </Text>
 );
 
-export const ProjectCard = ({ project }: { project: Project }) => (
+interface ProjectCardProps {
+  project: Project;
+  showFeaturedBadge?: boolean;
+}
+
+export const ProjectCard = ({ project, showFeaturedBadge = false }: ProjectCardProps) => (
   <Box
     p={6}
     borderRadius="8px"
@@ -35,6 +40,22 @@ export const ProjectCard = ({ project }: { project: Project }) => (
     display="flex"
     flexDirection="column"
   >
+    {showFeaturedBadge && project.featured && (
+      <Text
+        fontFamily={MONO_FONT}
+        fontSize="xs"
+        color={terminal.accent}
+        border="1px solid"
+        borderColor={terminal.accent}
+        borderRadius="4px"
+        px={2}
+        py={0.5}
+        alignSelf="flex-start"
+        mb={3}
+      >
+        featured
+      </Text>
+    )}
     <Flex justify="space-between" align="flex-start" gap={3} mb={2}>
       <Text fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
         {project.title}
