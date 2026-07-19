@@ -30,6 +30,7 @@ const Footer = () => {
         <Flex gap={6} justify="center" wrap="wrap" mb={8}>
           <Link
             href="https://www.linkedin.com/in/rami-alhussein/"
+            aria-label="LinkedIn profile"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -47,6 +48,7 @@ const Footer = () => {
 
           <Link
             href="mailto:ramialhussein98@gmail.com"
+            aria-label="Email Rami"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -64,6 +66,7 @@ const Footer = () => {
 
           <Link
             href="https://github.com/Alhusseinr"
+            aria-label="GitHub profile"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -81,6 +84,7 @@ const Footer = () => {
 
           <Link
             href="/files/Resume.pdf"
+            aria-label="Download resume PDF"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}

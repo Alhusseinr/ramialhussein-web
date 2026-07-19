@@ -11,8 +11,10 @@ const HomePage = () => {
     <Box bg="transparent" minH="100vh">
       <Seo />
       <Header />
-      <Experience />
-      <Projects />
+      <Box as="main">
+        <Experience />
+        <Projects />
+      </Box>
       <Footer />
     </Box>
   );

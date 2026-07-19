@@ -19,7 +19,7 @@ const ProjectsPage = () => {
       : allProjects.filter((project) => project.category === selectedCategory);
 
   return (
-    <Box minH="100vh">
+    <Box as="main" minH="100vh">
       <Seo
         title="Projects"
         path="/projects/"
