@@ -38,6 +38,6 @@ No test harness (deliberate — styling-focused static site): `npx tsc --noEmit`
 
 ## Known follow-ups / open items
 
-- **Disable GitHub Pages in repo settings** — old site serves stale content at alhusseinr.github.io/ramialhussein-web until then (canonical tags already point at Vercel)
+- GitHub Pages disabled 2026-07-19 — Vercel is the only host now
 - 4 moderate npm audit findings remain (breaking upgrades required)
 - Consider a custom domain on Vercel; update `SITE_URL` in `src/components/Seo.tsx` if added
