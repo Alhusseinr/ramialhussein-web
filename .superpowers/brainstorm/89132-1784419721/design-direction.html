@@ -1,0 +1,73 @@
+<h2>Which design direction feels right?</h2>
+<p class="subtitle">Your current site is dark with a Matrix-rain background, centered hero, and teal/blue/purple glassy cards. All three directions below drop the "junior dev portfolio" tropes (matrix rain, rainbow accents, "Who am I?") in favor of something that reads staff-level — but they get there differently. Click the one that feels most like you.</p>
+
+<div class="cards">
+  <div class="card" data-choice="editorial" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:0; overflow:hidden;">
+      <div style="background:#0a0a0b; padding:28px 24px; font-family:Georgia,serif; min-height:260px;">
+        <div style="color:#8a8a93; font-size:10px; letter-spacing:2px; font-family:ui-monospace,monospace;">RAMI ALHUSSEIN — SOFTWARE ENGINEER, JPMORGAN CHASE</div>
+        <div style="color:#f4f4f2; font-size:26px; line-height:1.25; margin-top:18px; max-width:90%;">I build authentication systems used by millions of Chase customers.</div>
+        <div style="color:#8a8a93; font-size:12px; margin-top:14px; font-family:-apple-system,sans-serif; line-height:1.6;">Six years shipping high-volume auth and data platforms — FIDO credentials, AI-powered gateways, Kafka pipelines.</div>
+        <div style="display:flex; gap:28px; margin-top:22px; font-family:ui-monospace,monospace;">
+          <div><div style="color:#f4f4f2; font-size:16px;">3.5M+</div><div style="color:#6b6b74; font-size:9px;">CUSTOMERS</div></div>
+          <div><div style="color:#f4f4f2; font-size:16px;">250K/day</div><div style="color:#6b6b74; font-size:9px;">TRANSACTIONS</div></div>
+          <div><div style="color:#f4f4f2; font-size:16px;">65%</div><div style="color:#6b6b74; font-size:9px;">FRAUD CUT</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Editorial Minimal</h3>
+      <p>Near-black canvas, big confident statement instead of a name-and-icons hero, serif display type, one muted accent, metrics woven in quietly. Reads like a staff engineer's personal site (Stripe/Linear alumni vibe). No background animation at all.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="terminal" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:0; overflow:hidden;">
+      <div style="background:#0d1117; padding:24px; font-family:ui-monospace,monospace; min-height:260px; background-image:linear-gradient(#161b22 1px, transparent 1px),linear-gradient(90deg,#161b22 1px, transparent 1px); background-size:32px 32px;">
+        <div style="color:#3fb950; font-size:11px;">~/rami-alhussein <span style="color:#8b949e;">— senior software engineer</span></div>
+        <div style="color:#e6edf3; font-size:22px; margin-top:16px; font-weight:600;">Rami Alhussein</div>
+        <div style="color:#8b949e; font-size:12px; margin-top:6px;">Authentication platforms · JPMorgan Chase</div>
+        <div style="border:1px solid #30363d; border-radius:6px; margin-top:18px; padding:12px; background:#0d1117;">
+          <div style="color:#8b949e; font-size:10px;">$ current --focus</div>
+          <div style="color:#e6edf3; font-size:11px; margin-top:6px;">→ Apple Card × Chase two-way SMS credential<br>→ FIDO tap-a-card · 3.5M+ customers<br>→ AWS Bedrock intent classification</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Refined Terminal</h3>
+      <p>Keeps your engineering DNA but matures it: the Matrix rain becomes a faint blueprint grid, monospace becomes intentional typography, one green/teal accent. Looks like a well-designed dev tool, not a hacker screensaver.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="bento" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:0; overflow:hidden;">
+      <div style="background:#09090b; padding:20px; min-height:260px; font-family:-apple-system,sans-serif;">
+        <div style="color:#fafafa; font-size:18px; font-weight:700;">Rami Alhussein</div>
+        <div style="color:#71717a; font-size:11px; margin-top:2px;">Senior Software Engineer · JPMorgan Chase</div>
+        <div style="display:grid; grid-template-columns:2fr 1fr; gap:8px; margin-top:14px;">
+          <div style="background:#18181b; border:1px solid #27272a; border-radius:10px; padding:12px;">
+            <div style="color:#a1a1aa; font-size:9px; text-transform:uppercase; letter-spacing:1px;">Now shipping</div>
+            <div style="color:#fafafa; font-size:12px; margin-top:4px; font-weight:600;">Apple Card × Chase SMS credential</div>
+            <div style="color:#71717a; font-size:10px; margin-top:2px;">250K transactions/day · 4 teams</div>
+          </div>
+          <div style="background:#18181b; border:1px solid #27272a; border-radius:10px; padding:12px; text-align:center;">
+            <div style="color:#fafafa; font-size:18px; font-weight:700;">3.5M+</div>
+            <div style="color:#71717a; font-size:9px;">FIDO customers</div>
+          </div>
+          <div style="background:#18181b; border:1px solid #27272a; border-radius:10px; padding:12px; text-align:center;">
+            <div style="color:#fafafa; font-size:18px; font-weight:700;">65%</div>
+            <div style="color:#71717a; font-size:9px;">fraud reduction</div>
+          </div>
+          <div style="background:#18181b; border:1px solid #27272a; border-radius:10px; padding:12px;">
+            <div style="color:#a1a1aa; font-size:9px; text-transform:uppercase; letter-spacing:1px;">AI Platform</div>
+            <div style="color:#fafafa; font-size:12px; margin-top:4px; font-weight:600;">Bedrock intent classification</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Impact Bento</h3>
+      <p>Metrics-forward bento grid — your numbers (3.5M+, 250K/day, 65%) do the talking in a modern product-style layout. Neutral zinc palette, no gradients, no animation gimmicks. Feels like a Vercel/Raycast-era product page.</p>
+    </div>
+  </div>
+</div>

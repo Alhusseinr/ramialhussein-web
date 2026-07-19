@@ -1,0 +1,102 @@
+<h2>Below the hero — how should the page flow?</h2>
+<p class="subtitle">Your current page is: Who am I? → Experience → Featured Projects → Footer. Both options below fold the "Who am I?" blurb into the hero (its content is already there) and keep a separate /projects page. The difference is how work is presented.</p>
+
+<div class="split">
+  <div class="mockup">
+    <div class="mockup-header">Option A — Case-study rows</div>
+    <div class="mockup-body" style="padding:0;">
+      <div style="background:#0d1117; padding:20px; font-family:-apple-system,sans-serif;">
+        <div style="color:#8b949e; font-size:9px; font-family:ui-monospace,monospace;">[ hero — split terminal ]</div>
+        <div style="border-top:1px solid #21262d; margin-top:12px; padding-top:12px;">
+          <div style="color:#3fb950; font-size:9px; font-family:ui-monospace,monospace; letter-spacing:1px;">## SELECTED WORK</div>
+          <div style="display:flex; justify-content:space-between; border-bottom:1px solid #21262d; padding:10px 0;">
+            <div>
+              <div style="color:#e6edf3; font-size:11px; font-weight:600;">Apple Card × Chase SMS credential</div>
+              <div style="color:#8b949e; font-size:9px;">Led 4 teams, discovery → production</div>
+            </div>
+            <div style="color:#3fb950; font-size:10px; font-family:ui-monospace,monospace;">250K/day</div>
+          </div>
+          <div style="display:flex; justify-content:space-between; border-bottom:1px solid #21262d; padding:10px 0;">
+            <div>
+              <div style="color:#e6edf3; font-size:11px; font-weight:600;">Tap-a-card FIDO authentication</div>
+              <div style="color:#8b949e; font-size:9px;">Passwordless rollout, core platform</div>
+            </div>
+            <div style="color:#3fb950; font-size:10px; font-family:ui-monospace,monospace;">3.5M+</div>
+          </div>
+          <div style="display:flex; justify-content:space-between; padding:10px 0;">
+            <div>
+              <div style="color:#e6edf3; font-size:11px; font-weight:600;">LLM log-analysis tool</div>
+              <div style="color:#8b949e; font-size:9px;">Self-serve triage UI for partners</div>
+            </div>
+            <div style="color:#3fb950; font-size:10px; font-family:ui-monospace,monospace;">-75% triage</div>
+          </div>
+        </div>
+        <div style="border-top:1px solid #21262d; margin-top:8px; padding-top:12px;">
+          <div style="color:#3fb950; font-size:9px; font-family:ui-monospace,monospace; letter-spacing:1px;">## EXPERIENCE</div>
+          <div style="display:flex; gap:10px; margin-top:8px;">
+            <div style="color:#6e7681; font-size:9px; font-family:ui-monospace,monospace; min-width:70px;">2025—now</div>
+            <div style="color:#e6edf3; font-size:10px;">Senior Associate SWE · JPMorgan Chase<br><span style="color:#8b949e; font-size:9px;">3-4 tight bullets, not a paragraph</span></div>
+          </div>
+          <div style="display:flex; gap:10px; margin-top:8px;">
+            <div style="color:#6e7681; font-size:9px; font-family:ui-monospace,monospace; min-width:70px;">2021—24</div>
+            <div style="color:#e6edf3; font-size:10px;">Associate SWE · JPMorgan Chase</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mockup">
+    <div class="mockup-header">Option B — Card grid (current style, matured)</div>
+    <div class="mockup-body" style="padding:0;">
+      <div style="background:#0d1117; padding:20px; font-family:-apple-system,sans-serif;">
+        <div style="color:#8b949e; font-size:9px; font-family:ui-monospace,monospace;">[ hero — split terminal ]</div>
+        <div style="border-top:1px solid #21262d; margin-top:12px; padding-top:12px;">
+          <div style="color:#3fb950; font-size:9px; font-family:ui-monospace,monospace; letter-spacing:1px;">## EXPERIENCE</div>
+          <div style="border:1px solid #30363d; border-radius:8px; padding:10px; margin-top:8px;">
+            <div style="color:#e6edf3; font-size:10px; font-weight:600;">Senior Associate SWE — JPMC</div>
+            <div style="color:#8b949e; font-size:9px; margin-top:3px;">Timeline card with bullets</div>
+          </div>
+        </div>
+        <div style="border-top:1px solid #21262d; margin-top:12px; padding-top:12px;">
+          <div style="color:#3fb950; font-size:9px; font-family:ui-monospace,monospace; letter-spacing:1px;">## PROJECTS</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:8px;">
+            <div style="border:1px solid #30363d; border-radius:8px; padding:10px;">
+              <div style="color:#e6edf3; font-size:10px; font-weight:600;">SMS Credential</div>
+              <div style="color:#8b949e; font-size:8px; margin-top:3px;">desc + tech badges</div>
+            </div>
+            <div style="border:1px solid #30363d; border-radius:8px; padding:10px;">
+              <div style="color:#e6edf3; font-size:10px; font-weight:600;">FIDO Tap-a-card</div>
+              <div style="color:#8b949e; font-size:8px; margin-top:3px;">desc + tech badges</div>
+            </div>
+            <div style="border:1px solid #30363d; border-radius:8px; padding:10px;">
+              <div style="color:#e6edf3; font-size:10px; font-weight:600;">Bedrock Intent AI</div>
+              <div style="color:#8b949e; font-size:8px; margin-top:3px;">desc + tech badges</div>
+            </div>
+            <div style="border:1px solid #30363d; border-radius:8px; padding:10px;">
+              <div style="color:#e6edf3; font-size:10px; font-weight:600;">LLM Log Tool</div>
+              <div style="color:#8b949e; font-size:8px; margin-top:3px;">desc + tech badges</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="options">
+  <div class="option" data-choice="rows" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Case-study rows</h3>
+      <p>Work first, experience second. Each project is a tight row: title, one line, one headline metric in green mono. Dense, scannable, very staff-engineer. Experience becomes a compact two-column timeline with short bullets instead of paragraphs.</p>
+    </div>
+  </div>
+  <div class="option" data-choice="grid" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Card grid, matured</h3>
+      <p>Keeps your current experience-then-projects order and card feel, but restyled: uniform borders, no rainbow accents, tech badges in mono. More familiar, slightly more "portfolio."</p>
+    </div>
+  </div>
+</div>

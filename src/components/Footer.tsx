@@ -80,7 +80,7 @@ const Footer = () => {
           </Link>
 
           <Link
-            href="./files/Resume.pdf"
+            href="/files/Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}

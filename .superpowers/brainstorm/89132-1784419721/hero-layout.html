@@ -1,0 +1,89 @@
+<h2>How should the hero be laid out?</h2>
+<p class="subtitle">Same Refined Terminal style in all three — dark GitHub-ish canvas, faint blueprint grid, green accent, monospace details. The difference is structure. Full-width previews below; click one.</p>
+
+<div class="options">
+  <div class="option" data-choice="split" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Split hero — identity left, live terminal right</h3>
+      <p>Name, title, and links on the left; a "terminal window" card on the right showing what you're shipping right now. Feels like a dev tool landing page. Strong on wide screens, stacks cleanly on mobile.</p>
+      <div class="mockup" style="margin-top:12px;">
+        <div class="mockup-body" style="padding:0;">
+          <div style="background:#0d1117; padding:28px; display:flex; gap:24px; align-items:center; background-image:linear-gradient(#161b2233 1px, transparent 1px),linear-gradient(90deg,#161b2233 1px, transparent 1px); background-size:28px 28px;">
+            <div style="flex:1;">
+              <div style="color:#3fb950; font-family:ui-monospace,monospace; font-size:10px;">jersey city, nj · 6+ yrs</div>
+              <div style="color:#e6edf3; font-size:24px; font-weight:700; margin-top:8px;">Rami Alhussein</div>
+              <div style="color:#8b949e; font-size:12px; margin-top:4px;">Senior Software Engineer — authentication platforms at JPMorgan Chase</div>
+              <div style="display:flex; gap:10px; margin-top:14px;">
+                <span style="border:1px solid #30363d; color:#e6edf3; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">github</span>
+                <span style="border:1px solid #30363d; color:#e6edf3; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">linkedin</span>
+                <span style="border:1px solid #3fb950; color:#3fb950; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">resume ↓</span>
+              </div>
+            </div>
+            <div style="flex:1; border:1px solid #30363d; border-radius:8px; background:#010409; overflow:hidden;">
+              <div style="background:#161b22; padding:6px 10px; display:flex; gap:5px; align-items:center;">
+                <span style="width:8px;height:8px;border-radius:50%;background:#f85149;display:inline-block;"></span>
+                <span style="width:8px;height:8px;border-radius:50%;background:#d29922;display:inline-block;"></span>
+                <span style="width:8px;height:8px;border-radius:50%;background:#3fb950;display:inline-block;"></span>
+                <span style="color:#8b949e; font-size:9px; font-family:ui-monospace,monospace; margin-left:6px;">rami@chase ~ </span>
+              </div>
+              <div style="padding:12px; font-family:ui-monospace,monospace; font-size:10px; line-height:1.7;">
+                <div style="color:#3fb950;">$ whoami --now</div>
+                <div style="color:#e6edf3;">→ Apple Card × Chase SMS credential <span style="color:#8b949e;">250K txn/day</span></div>
+                <div style="color:#e6edf3;">→ FIDO tap-a-card <span style="color:#8b949e;">3.5M+ customers</span></div>
+                <div style="color:#e6edf3;">→ AWS Bedrock intent classification</div>
+                <div style="color:#3fb950; margin-top:4px;">$ <span style="background:#3fb950; width:6px; height:11px; display:inline-block;"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="statement" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Statement hero — one big line, metrics beneath</h3>
+      <p>Left-aligned, no card in the hero at all. A single confident sentence about what you do, then a monospace metrics strip. Quietest and most senior-reading of the three; the terminal flavor lives in type and small details, not a window chrome.</p>
+      <div class="mockup" style="margin-top:12px;">
+        <div class="mockup-body" style="padding:0;">
+          <div style="background:#0d1117; padding:32px 28px; background-image:linear-gradient(#161b2233 1px, transparent 1px),linear-gradient(90deg,#161b2233 1px, transparent 1px); background-size:28px 28px;">
+            <div style="color:#3fb950; font-family:ui-monospace,monospace; font-size:10px;">~/rami-alhussein</div>
+            <div style="color:#e6edf3; font-size:26px; font-weight:700; margin-top:12px; max-width:85%; line-height:1.3;">I build the authentication systems behind millions of Chase logins.</div>
+            <div style="color:#8b949e; font-size:12px; margin-top:10px;">Senior Software Engineer at JPMorgan Chase — Java, Kafka, and cloud-native platforms.</div>
+            <div style="display:flex; gap:24px; margin-top:20px; font-family:ui-monospace,monospace; border-top:1px solid #21262d; padding-top:14px;">
+              <div><span style="color:#e6edf3; font-size:13px;">3.5M+</span> <span style="color:#6e7681; font-size:9px;">FIDO USERS</span></div>
+              <div><span style="color:#e6edf3; font-size:13px;">250K/day</span> <span style="color:#6e7681; font-size:9px;">SMS TXNS</span></div>
+              <div><span style="color:#e6edf3; font-size:13px;">-65%</span> <span style="color:#6e7681; font-size:9px;">FRAUD</span></div>
+              <div><span style="color:#e6edf3; font-size:13px;">-50%</span> <span style="color:#6e7681; font-size:9px;">INCIDENTS</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="option" data-choice="centered" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Centered hero — your current structure, restyled</h3>
+      <p>Keeps the centered name → title → links flow your site has today, so the redesign is purely a reskin. Lowest-risk option, but centered heroes read more "portfolio template" than the other two.</p>
+      <div class="mockup" style="margin-top:12px;">
+        <div class="mockup-body" style="padding:0;">
+          <div style="background:#0d1117; padding:32px 28px; text-align:center; background-image:linear-gradient(#161b2233 1px, transparent 1px),linear-gradient(90deg,#161b2233 1px, transparent 1px); background-size:28px 28px;">
+            <div style="color:#e6edf3; font-size:24px; font-weight:700;">Rami Alhussein</div>
+            <div style="color:#3fb950; font-family:ui-monospace,monospace; font-size:11px; margin-top:6px;">senior software engineer @ jpmorgan chase</div>
+            <div style="color:#8b949e; font-size:11px; margin-top:8px; max-width:70%; margin-left:auto; margin-right:auto;">High-volume authentication and data platforms — FIDO, Kafka, AWS Bedrock.</div>
+            <div style="display:flex; gap:10px; justify-content:center; margin-top:14px;">
+              <span style="border:1px solid #30363d; color:#e6edf3; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">github</span>
+              <span style="border:1px solid #30363d; color:#e6edf3; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">linkedin</span>
+              <span style="border:1px solid #30363d; color:#e6edf3; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">email</span>
+              <span style="border:1px solid #3fb950; color:#3fb950; font-size:9px; padding:4px 10px; border-radius:6px; font-family:ui-monospace,monospace;">resume ↓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
