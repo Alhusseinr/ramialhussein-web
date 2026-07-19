@@ -4,7 +4,7 @@ Last updated: 2026-07-19
 
 ## What this project is
 
-Personal portfolio site for **Rami Alhussein** (Senior Associate Software Engineer, JPMorgan Chase — authentication platforms). Canonical host: **Vercel** at `https://ramialhussein-web.vercel.app` (auto-deploys on merge to master, PR previews).
+Personal portfolio site for **Rami Alhussein** (Senior Associate Software Engineer, JPMorgan Chase — authentication platforms). Canonical URL: **`https://www.ramialhussein.com`** (custom domain on Vercel; apex 307-redirects to www; auto-deploys on merge to master, PR previews). GitHub Pages disabled 2026-07-19.
 
 - **Stack:** Next.js 15 (Pages Router, static export via `output: 'export'`), React 19, TypeScript, Chakra UI v3
 - **Pages:** `pages/index.tsx` (Hero → Experience → Projects → Footer), `pages/projects.tsx` (all projects + category filters), `pages/404.tsx` (terminal-style)
@@ -36,8 +36,10 @@ Gotchas: `ProjectCard`/`TechChip` are exported from `src/components/Projects.tsx
 
 No test harness (deliberate — styling-focused static site): `npx tsc --noEmit` (covers `src/` + `pages/`) → `npm run build` → visual check (Playwright screenshots at 1280px and 390px widths).
 
+- **PR #4** — custom domain in SEO (`SITE_URL` → www.ramialhussein.com), robots.txt + sitemap.xml, semantic heading hierarchy (one h1/page), postcss advisory fixed via npm `overrides` (audit now 0), pruned unused framer-motion/_headers.txt/stale `main` field, GitHub Actions CI (tsc + build on PRs/master)
+
 ## Known follow-ups / open items
 
-- GitHub Pages disabled 2026-07-19 — Vercel is the only host now
-- 4 moderate npm audit findings remain (breaking upgrades required)
-- Consider a custom domain on Vercel; update `SITE_URL` in `src/components/Seo.tsx` if added
+- Update `sitemap.xml` lastmod dates when pages meaningfully change
+- Consider project case-study pages (top 2-3 projects, challenge → architecture → impact) — highest-value remaining content work
+- The `.vercel.app` URL still serves 200 (no redirect to the custom domain) — canonical tags mitigate; optionally set redirect in Vercel domain settings
