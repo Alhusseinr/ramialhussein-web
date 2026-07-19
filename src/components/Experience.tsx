@@ -5,6 +5,7 @@ import { terminal, MONO_FONT } from "../theme/terminal";
 
 const SectionLabel = ({ children }: { children: string }) => (
   <Text
+    as="h2"
     fontFamily={MONO_FONT}
     fontSize="sm"
     color={terminal.accent}
@@ -38,7 +39,7 @@ const Experience = () => {
               mb={2}
               gap={1}
             >
-              <Text fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
+              <Text as="h3" fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
                 {item.title}
               </Text>
               <Text
@@ -95,7 +96,7 @@ const Experience = () => {
               mb={2}
               gap={1}
             >
-              <Text fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
+              <Text as="h3" fontSize="lg" fontWeight="600" color={terminal.textPrimary}>
                 {item.title}
               </Text>
               <Text

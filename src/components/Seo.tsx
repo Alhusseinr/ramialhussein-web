@@ -1,7 +1,7 @@
 import React from "react";
 import Head from "next/head";
 
-export const SITE_URL = "https://ramialhussein-web.vercel.app";
+export const SITE_URL = "https://www.ramialhussein.com";
 const SITE_NAME = "Rami Alhussein";
 const DEFAULT_DESCRIPTION =
   "Senior Software Engineer at JPMorgan Chase building high-volume authentication platforms — FIDO credentials, Kafka pipelines, and AI-powered systems serving millions of customers.";

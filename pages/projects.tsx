@@ -19,7 +19,7 @@ const ProjectsPage = () => {
       : allProjects.filter((project) => project.category === selectedCategory);
 
   return (
-    <Box minH="100vh">
+    <Box as="main" minH="100vh">
       <Seo
         title="Projects"
         path="/projects/"
@@ -45,6 +45,7 @@ const ProjectsPage = () => {
         </Box>
 
         <Text
+          as="h1"
           fontFamily={MONO_FONT}
           fontSize="sm"
           color={terminal.accent}

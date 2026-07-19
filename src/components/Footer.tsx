@@ -19,7 +19,7 @@ const Footer = () => {
         borderColor={terminal.divider}
       >
         <Box textAlign="center" mb={8}>
-          <Text fontSize="xl" fontWeight="bold" color={terminal.textPrimary} mb={4}>
+          <Text as="h2" fontSize="xl" fontWeight="bold" color={terminal.textPrimary} mb={4}>
             Let's Connect
           </Text>
           <Text fontSize="md" color={terminal.textSecondary} maxW="500px" mx="auto">
@@ -30,6 +30,7 @@ const Footer = () => {
         <Flex gap={6} justify="center" wrap="wrap" mb={8}>
           <Link
             href="https://www.linkedin.com/in/rami-alhussein/"
+            aria-label="LinkedIn profile"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -47,6 +48,7 @@ const Footer = () => {
 
           <Link
             href="mailto:ramialhussein98@gmail.com"
+            aria-label="Email Rami"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -64,6 +66,7 @@ const Footer = () => {
 
           <Link
             href="https://github.com/Alhusseinr"
+            aria-label="GitHub profile"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
@@ -81,6 +84,7 @@ const Footer = () => {
 
           <Link
             href="/files/Resume.pdf"
+            aria-label="Download resume PDF"
             target="_blank"
             rel="noopener noreferrer"
             color={terminal.textSecondary}
